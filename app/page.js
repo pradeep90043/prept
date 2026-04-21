@@ -3,7 +3,7 @@ import { Button } from "../components/ui/button";
 
 export default function Home() {
   return (<div>
-    <Button variant="ghost">Primary</Button>
+    <Button variant="golden">Primary</Button>
   </div>
   );
 }
